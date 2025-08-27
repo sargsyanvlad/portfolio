@@ -1,0 +1,329 @@
+.experience {
+  background: linear-gradient(135deg, rgba(102, 126, 234, 0.05) 0%, rgba(118, 75, 162, 0.05) 100%);
+}
+
+.experience-timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.experience-timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  transform: translateX(-50%);
+}
+
+.experience-item {
+  position: relative;
+  margin-bottom: 3rem;
+  width: 45%;
+}
+
+.experience-item.left {
+  left: 0;
+}
+
+.experience-item.right {
+  left: 55%;
+}
+
+.experience-item::before {
+  content: '';
+  position: absolute;
+  top: 2rem;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 50%;
+  border: 4px solid #0a0a0a;
+}
+
+.experience-item.left::before {
+  right: -60px;
+}
+
+.experience-item.right::before {
+  left: -60px;
+}
+
+.experience-card {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 2rem;
+  border-radius: 12px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.experience-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(102, 126, 234, 0.3);
+  transform: translateY(-5px);
+}
+
+.experience-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  padding: 0.5rem;
+  border-radius: 8px;
+  position: relative;
+  padding-right: 8rem;
+}
+
+.experience-header:hover {
+  background: rgba(255, 255, 255, 0.02);
+  border-radius: 8px;
+  padding: 0.5rem;
+  margin: -0.5rem -0.5rem 1rem -0.5rem;
+}
+
+.company-info h3 {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+}
+
+.company-info h4 {
+  font-size: 1.1rem;
+  color: #667eea;
+  font-weight: 500;
+}
+
+.experience-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  align-items: flex-end;
+}
+
+.expand-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  background: rgba(102, 126, 234, 0.1);
+  border-radius: 50%;
+  color: #667eea;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 0.5rem;
+}
+
+.expand-toggle:hover {
+  background: rgba(102, 126, 234, 0.2);
+  transform: scale(1.1);
+}
+
+.expand-toggle svg {
+  font-size: 0.8rem;
+}
+
+.meta-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+  color: #a0a0a0;
+}
+
+.meta-item svg {
+  color: #667eea;
+  font-size: 0.8rem;
+}
+
+.project-info {
+  margin-bottom: 2rem;
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.project-period {
+  font-size: 0.85rem;
+  color: #667eea;
+  font-weight: 500;
+  margin-bottom: 0.8rem;
+  font-style: italic;
+}
+
+.company-projects {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 1.5rem;
+}
+
+.project-name {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.project-icon {
+  font-size: 0.8rem;
+  color: #667eea;
+}
+
+.project-description {
+  font-size: 0.95rem;
+  color: #cccccc;
+  line-height: 1.6;
+}
+
+.responsibilities {
+  margin-bottom: 1.5rem;
+}
+
+.responsibilities h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.responsibilities ul {
+  list-style: none;
+  padding: 0;
+}
+
+.responsibilities li {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: #a0a0a0;
+  line-height: 1.5;
+}
+
+.responsibilities li::before {
+  content: '▸';
+  position: absolute;
+  left: 0;
+  color: #667eea;
+  font-weight: bold;
+}
+
+.technologies h6 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 0.8rem;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.tech-tag {
+  background: rgba(102, 126, 234, 0.1);
+  color: #667eea;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid rgba(102, 126, 234, 0.3);
+  transition: all 0.3s ease;
+}
+
+.tech-tag:hover {
+  background: rgba(102, 126, 234, 0.2);
+  border-color: rgba(102, 126, 234, 0.5);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 900px) {
+  .experience-timeline::before {
+    left: 20px;
+  }
+  .experience-item {
+    width: 100%;
+    left: 0 !important;
+    padding-left: 50px;
+    margin-bottom: 2rem;
+  }
+  .experience-item::before {
+    left: -30px !important;
+    right: auto !important;
+  }
+  .experience-card {
+    padding: 1.2rem;
+  }
+  .experience-header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 0.3rem;
+    padding-top: 2.5rem;
+    padding-right: 0.3rem;
+  }
+  .company-info h3 {
+    font-size: 1.1rem;
+  }
+  .company-info h4 {
+    font-size: 0.95rem;
+  }
+  .project-name {
+    font-size: 0.95rem;
+  }
+  .project-info {
+    padding: 1rem;
+  }
+  .responsibilities li {
+    font-size: 0.8rem;
+  }
+  .tech-tag {
+    font-size: 0.7rem;
+    padding: 0.2rem 0.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .experience {
+    padding: 40px 0 20px 0;
+  }
+  .experience-card {
+    padding: 0.7rem;
+  }
+  .experience-header {
+    padding: 0.2rem;
+    padding-top: 2.2rem;
+    padding-right: 0.2rem;
+  }
+  .company-info h3 {
+    font-size: 1rem;
+  }
+  .company-info h4 {
+    font-size: 0.85rem;
+  }
+  .project-name {
+    font-size: 0.85rem;
+  }
+  .project-info {
+    padding: 0.8rem;
+  }
+  .responsibilities li {
+    font-size: 0.7rem;
+  }
+  .tech-tag {
+    font-size: 0.65rem;
+    padding: 0.15rem 0.4rem;
+  }
+} 
