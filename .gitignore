@@ -7,3 +7,4 @@ node_modules
 /httpRequests/
 # GitHub Copilot persisted chat sessions
 /copilot/chatSessions
+.vercel
